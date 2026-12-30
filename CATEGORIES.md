@@ -2,116 +2,170 @@
 
 Generated from channels.json. Each category is also its own playlist.
 
-### Canadian News (4)
-Canadian national and city newscasts.  
+### Canadian News (7)
+Canadian national and city newscasts.
+
 Playlist: categories/canadian-news.m3u
 
-Global News, CityNews Toronto, CityNews Vancouver, CityNews Edmonton
+Global News, CityNews Toronto, CityNews Vancouver, CityNews Edmonton, Global News Saskatoon, Global News Winnipeg, CBC News Network
 
-### World News (9)
-International 24-hour news from public and major broadcasters.  
+### World News (12)
+International 24-hour news from public and major broadcasters.
+
 Playlist: categories/world-news.m3u
 
-BBC News, DW News, France 24 English, Al Jazeera English, NHK World-Japan, NBC News NOW, ABC News Live, LiveNOW from FOX, Scripps News
+BBC News, DW News, France 24 English, Al Jazeera English, NHK World-Japan, NBC News NOW, ABC News Live, LiveNOW from FOX, Scripps News, CBS News 24/7, Reuters TV, USA Today
 
 ### Business News (4)
-Markets, money and tech.  
+Markets, money and tech.
+
 Playlist: categories/business-news.m3u
 
 Bloomberg TV+, Bloomberg, Yahoo Finance, Cheddar News
 
-### Weather (3)
-Live forecasts and storm coverage.  
+### Weather (4)
+Live forecasts and storm coverage.
+
 Playlist: categories/weather.m3u
 
-The Weather Network, Fox Weather, AccuWeather NOW
+The Weather Network, Fox Weather, AccuWeather NOW, WeatherNation
 
-### Science & Space (2)
-Space, astronomy and science programming.  
+### Science & Space (3)
+Space, astronomy and science programming.
+
 Playlist: categories/science-space.m3u
 
-Space Live powered by sen, Smithsonian Channel Selects
+Space Live powered by sen, Smithsonian Channel Selects, Curiosity NOW
 
-### Nature & Wildlife (5)
-Wildlife, natural history and live safaris.  
+### Nature & Wildlife (7)
+Wildlife, natural history and live safaris.
+
 Playlist: categories/nature-wildlife.m3u
 
-WildEarth, BBC Earth US, Love Nature, NatureTime, Love Pets
+WildEarth, BBC Earth US, Love Nature, NatureTime, Love Pets, WaterBear, The Pet Collective
 
 ### History & Documentary (4)
-Documentaries, history and true stories.  
+Documentaries, history and true stories.
+
 Playlist: categories/history-documentary.m3u
 
-Autentic History, The New Detectives, 48 Hours, Antiques Roadshow UK
+Autentic History, Antiques Roadshow UK, Documentary+, History Hit
 
-### Travel & Scenic (8)
-Travel shows, beaches, drones and places.  
+### True Crime & Investigation (5)
+True-crime series, courtroom shows and investigations.
+
+Playlist: categories/true-crime-investigation.m3u
+
+The New Detectives, 48 Hours, Court TV, Dateline 24/7, Pluto TV True Crime
+
+### Travel & Scenic (10)
+Travel shows, beaches, drones and places.
+
 Playlist: categories/travel-scenic.m3u
 
-Autentic Travel, BBC Travel, Fun Roads, DroneTV, Beach TV Key West & Florida Keys, Beach TV Florida & Alabama, Beach TV Myrtle Beach & The Grand Strand, Beach TV Panama City
+Autentic Travel, BBC Travel, Fun Roads, DroneTV, Beach TV Key West & Florida Keys, Beach TV Florida & Alabama, Beach TV Myrtle Beach & The Grand Strand, Beach TV Panama City, Palm Beaches TV, MyDestination.TV
 
-### Food & Home (8)
-Cooking, design, home and garden.  
+### Food & Home (10)
+Cooking, design, home and garden.
+
 Playlist: categories/food-home.m3u
 
-America's Test Kitchen, Gusto TV, The Jamie Oliver Channel, Tastemade, Bon Appétit, Homeful, The Design Network, Pluto TV Food
+America's Test Kitchen, Gusto TV, The Jamie Oliver Channel, Tastemade, Bon Appétit, Homeful, The Design Network, Pluto TV Food, Recipe.TV, Hobby Maker
 
-### Kids & Family (7)
-Cartoons and shows safe for children.  
+### Kids & Family (12)
+Cartoons and shows safe for children.
+
 Playlist: categories/kids-family.m3u
 
-TVOKids, Nick Jr., Nicktoons, SpongeBob SquarePants, Dora TV, Totally Turtles, Pluto TV Retro Kid
+TVOKids, Nick Jr., Nicktoons, SpongeBob SquarePants, Dora TV, Totally Turtles, Pluto TV Retro Kid, PBS Kids, Kidoodle.TV, HappyKids, Pop, MeTV Toons
 
-### Classic TV Series (14)
-Sitcoms, westerns and dramas from TV's golden years.  
-Playlist: categories/classic-tv.m3u
+### Classic Sitcoms (9)
+Sitcoms and family favorites from TV's golden years.
 
-I Love Lucy, The Andy Griffith Show, The Beverly Hillbillies, Happy Days, Three's Company, Cheers, Frasier, Bonanza, Rawhide, Perry Mason, Matlock, Mission Impossible, Classic TV: Families, Pluto TV Classic TV Variety
+Playlist: categories/classic-sitcoms.m3u
 
-### Drama & Crime Series (8)
-Procedurals, mysteries and dramas.  
+I Love Lucy, The Andy Griffith Show, The Beverly Hillbillies, Happy Days, Three's Company, Cheers, Frasier, Classic TV: Families, Hogan's Heroes
+
+### Classic Drama & Westerns (8)
+Classic dramas, westerns and adventure series.
+
+Playlist: categories/classic-drama.m3u
+
+Bonanza, Rawhide, Perry Mason, Matlock, Mission Impossible, Classic TV Crime Drama, The Love Boat, Pluto TV The Twilight Zone
+
+### Drama & Crime Series (9)
+Procedurals, mysteries and dramas.
+
 Playlist: categories/drama-crime.m3u
 
-NCIS, NCIS: Los Angeles, JAG, Nash Bridges, Doc Martin, Pluto TV Crime Drama, Pluto TV FBI, Classic TV Crime Drama
+NCIS, NCIS: Los Angeles, JAG, Nash Bridges, Doc Martin, Pluto TV Crime Drama, Pluto TV FBI, Pluto TV Retro Crime Action, Pluto TV Retro Crime Drama
 
 ### Comedy (5)
-Stand-up, sitcoms and talk shows.  
+Sitcoms, stand-up and comedy series.
+
 Playlist: categories/comedy.m3u
 
-British Comedy, Pluto TV Comedy, Drybar Comedy, The Graham Norton Show, The Conners
+British Comedy, Pluto TV Comedy, Drybar Comedy, The Conners, More Pluto TV Comedy
 
-### Reality & Game Shows (5)
-Game shows, courtrooms and competitions.  
+### Talk & Variety (4)
+Talk shows, variety and classic entertainment.
+
+Playlist: categories/talk-variety.m3u
+
+Pluto TV Classic TV Variety, The Graham Norton Show, The Carol Burnett Show, Best of The Drew Barrymore Show
+
+### Reality & Game Shows (6)
+Game shows, courtrooms and competitions.
+
 Playlist: categories/reality-game.m3u
 
-The Price Is Right, The Judge Judy Channel, Bar Rescue, Bondi Rescue, Gordon Ramsay's Hell's Kitchen
+The Price Is Right, The Judge Judy Channel, Bar Rescue, Bondi Rescue, Gordon Ramsay's Hell's Kitchen, Pluto TV Reality
 
-### Movies (10)
-Movie channels by genre.  
-Playlist: categories/movies.m3u
+### Action & Sci-Fi Movies (3)
+Action, adventure and science-fiction films.
 
-Pluto TV Action Movies, Pluto TV Comedy Movies, Pluto TV Drama Movies, Pluto TV Westerns, Pluto Classic Movie Westerns, Pluto TV Sci-Fi, Pluto TV Retro Action Movies, MovieSphere, Classic Movies, Paramount Movie Channel
+Playlist: categories/movies-action-scifi.m3u
 
-### Music Videos & Concerts (18)
-Music videos, concerts and genre music channels.  
+Pluto TV Action Movies, Pluto TV Sci-Fi, Pluto TV Retro Action Movies
+
+### Comedy & Drama Movies (4)
+Comedy, drama and general movie channels.
+
+Playlist: categories/movies-comedy-drama.m3u
+
+Pluto TV Comedy Movies, Pluto TV Drama Movies, MovieSphere, Paramount Movie Channel
+
+### Westerns & Classic Movies (3)
+Westerns and classic movies.
+
+Playlist: categories/movies-westerns-classics.m3u
+
+Pluto TV Westerns, Pluto Classic Movie Westerns, Classic Movies
+
+### Music Videos & Concerts (20)
+Music videos, concerts and genre music channels.
+
 Playlist: categories/music.m3u
 
-Qello Concerts by Stingray, Stingray Classic Rock, Stingray Classica, Stingray DJAZZ, Stingray Smooth Jazz, Stingray Easy Listening, Stingray Hot Country, Stingray Jukebox Oldies, Stingray Flashback 70's, Stingray Everything '80s, Stingray Nothin' But 90s, Stingray Hit List, Stingray Soul Storm, Movie Music by Stingray, Stingray Karaoke, MTV Classic, Yo! MTV, Stingray Holiday Hits
+Qello Concerts by Stingray, Stingray Classic Rock, Stingray Classica, Stingray DJAZZ, Stingray Smooth Jazz, Stingray Easy Listening, Stingray Hot Country, Stingray Jukebox Oldies, Stingray Flashback 70's, Stingray Everything '80s, Stingray Nothin' But 90s, Stingray Hit List, Stingray Soul Storm, Movie Music by Stingray, Stingray Karaoke, MTV Classic, Yo! MTV, Stingray Holiday Hits, Stingray Alternative, Stingray Remember the 80s
 
 ### Relax: Music & Scenery (6)
-Ambient scenery with calm music. Good background TV.  
+Ambient scenery with calm music. Good background TV.
+
 Playlist: categories/relax.m3u
 
 Stingray Naturescape, Stingray Cityscapes, Stingray Cozy Cafe, Stingray The Spa, ZenLIFE by Stingray, Stingray Holidayscapes
 
 ### Sports & Outdoors (6)
-Action sports, rodeo, fishing and the outdoors.  
+Action sports, rodeo, fishing and the outdoors.
+
 Playlist: categories/sports-outdoors.m3u
 
 Red Bull TV, TSN The Ocho, FIFA+, The Cowboy Channel Canada, Wild TV, Pluto TV Snooker 900
 
 ### Faith (2)
-Religious programming.  
+Religious programming.
+
 Playlist: categories/faith.m3u
 
 EWTN Canada, 3ABN Canada

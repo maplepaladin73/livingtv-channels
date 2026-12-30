@@ -137,6 +137,10 @@ def main():
         members = [c for c in channels if c["category"] == cid]
         if members:
             write_m3u(dist / "categories" / f"{cid}.m3u", members, cats)
+    # Remove playlists left behind when a category is renamed or split.
+    for old in (dist / "categories").glob("*.m3u"):
+        if old.stem not in cats:
+            old.unlink()
     if args.guide:
         ids = {c["tvg_id"] for c in channels if c.get("tvg_id")}
         covered = filter_guide(args.guide, ids, dist / "guide.xml.gz")

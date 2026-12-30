@@ -27,7 +27,7 @@ The guide link is optional. Living TV also finds now/next listings by itself for
 
 ## Categories
 
-Canadian News · World News · Business News · Weather · Science & Space · Nature & Wildlife · History & Documentary · Travel & Scenic · Food & Home · Kids & Family · Classic TV Series · Drama & Crime Series · Comedy · Reality & Game Shows · Movies · Music Videos & Concerts · Relax: Music & Scenery · Sports & Outdoors · Faith
+Canadian News · World News · Business News · Weather · Science & Space · Nature & Wildlife · History & Documentary · True Crime & Investigation · Travel & Scenic · Food & Home · Kids & Family · Classic Sitcoms · Classic Drama & Westerns · Drama & Crime Series · Comedy · Talk & Variety · Reality & Game Shows · Action & Sci-Fi Movies · Comedy & Drama Movies · Westerns & Classic Movies · Music Videos & Concerts · Relax: Music & Scenery · Sports & Outdoors · Faith
 
 ## What plays on Apple TV
 

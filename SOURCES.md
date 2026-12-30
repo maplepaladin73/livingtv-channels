@@ -14,3 +14,4 @@ A channel is added only if all of these are true.
 - CBC News Network (international feed) and PBS Nature/Travel: the stream loads, but the video is blocked from Canada.
 - NASA TV: the old public NASA TV feeds still answer, but all their video is gone (404). NASA's live coverage is now on NASA+ and YouTube, and neither has a public HLS link. We'll add it if one appears.
 - Cable channels (A&E, AMC, CNN, CP24, HGTV, TLC and others) that showed up in public IPTV lists: these are unlicensed re-streams.
+- Checked again on 2026-12-30 and left out because the public streams did not play from Canada: CPAC English, Journy, Tastemade Travel, BBC Home & Garden, Mr Bean Animated, Comedy Dynamics, and FilmRise Movies / FilmRise Sci-Fi.
