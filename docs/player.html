@@ -17,6 +17,11 @@
   .search{flex:1;min-width:200px}
   .search input{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:15px}
   .search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .filters{display:flex;gap:8px;overflow-x:auto;padding:10px 20px 12px;scrollbar-width:thin}
+  .chip{flex:0 0 auto;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer;font-size:14px}
+  .chip:hover{border-color:var(--accent)}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#171204;font-weight:700}
+  .chip .n{opacity:.75;font-size:12px;margin-left:4px}
   main{max-width:1280px;margin:0 auto;padding:0 20px 40px}
   .stage{position:sticky;top:65px;z-index:10;background:var(--bg);padding:16px 0 8px}
   video{width:100%;max-height:58vh;background:#000;border-radius:14px;display:block;box-shadow:0 12px 40px #0009}
@@ -58,6 +63,7 @@
   </div>
 </header>
 <main>
+  <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
   <div class="stage">
     <video id="v" controls playsinline></video>
     <div class="now">
@@ -95,6 +101,7 @@ const store={
 };
 let favs=new Set(store.get('ltv-favs',[]));
 let recents=store.get('ltv-recent',[]);
+let activeFilter='all';
 let hls=null, current=null;
 
 function card(ch){
@@ -117,7 +124,8 @@ function toggleFav(url){
     if(el.dataset.url===url){const st=el.querySelector('.star');st.classList.toggle('on',favs.has(url));st.textContent=favs.has(url)?'★':'☆';}
   });
   if(current&&current.url===url)syncFavNow();
-  renderRails();
+  buildFilters();
+  renderView();
 }
 function syncFavNow(){
   favNow.hidden=!current;
@@ -162,16 +170,34 @@ function renderRails(){
     if(sec)rails.appendChild(sec);
   });
 }
-function renderSearch(){
-  const needle=q.value.trim().toLowerCase();
-  if(!needle){results.hidden=true;rails.hidden=false;return;}
-  rails.hidden=true;results.hidden=false;
-  resultGrid.innerHTML='';
-  DATA.channels.filter(ch=>ch.name.toLowerCase().includes(needle)).forEach(ch=>resultGrid.appendChild(card(ch)));
-  if(!resultGrid.children.length)resultGrid.innerHTML='<p class="hint">No channels match that search.</p>';
+function buildFilters(){
+  const wrap=document.getElementById('filters');
+  const mk=(value,label,count)=>{
+    const b=document.createElement('button');b.className='chip'+(value===activeFilter?' active':'');b.dataset.filter=value;
+    b.innerHTML=label+(count!=null?` <span class="n">${count}</span>`:'');
+    b.onclick=()=>{activeFilter=value;buildFilters();renderView();};
+    return b;
+  };
+  wrap.innerHTML='';
+  wrap.appendChild(mk('all','All',DATA.channels.length));
+  wrap.appendChild(mk('favs','★ Favorites',favs.size));
+  DATA.categories.forEach(c=>wrap.appendChild(mk(c.id,c.title,DATA.channels.filter(ch=>ch.category===c.id).length)));
 }
-q.addEventListener('input',renderSearch);
-renderRails();
+function renderView(){
+  const needle=q.value.trim().toLowerCase();
+  const matches=ch=>(!needle||ch.name.toLowerCase().includes(needle))
+    &&(activeFilter==='all'||(activeFilter==='favs'?favs.has(ch.url):ch.category===activeFilter));
+  if(activeFilter==='all'&&!needle){results.hidden=true;rails.hidden=false;renderRails();return;}
+  rails.hidden=true;results.hidden=false;
+  const title=activeFilter==='all'?'Search results':(activeFilter==='favs'?'★ Favorites':(catById[activeFilter]||{}).title||activeFilter);
+  results.querySelector('h2').textContent=title+(needle?` — “${q.value.trim()}”`:'');
+  resultGrid.innerHTML='';
+  DATA.channels.filter(matches).forEach(ch=>resultGrid.appendChild(card(ch)));
+  if(!resultGrid.children.length)resultGrid.innerHTML='<p class="hint">No channels match. Try a different category or search.</p>';
+}
+q.addEventListener('input',renderView);
+buildFilters();
+renderView();
 </script>
 </body>
 </html>
