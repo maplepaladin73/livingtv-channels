@@ -21,6 +21,8 @@
   .chip{flex:0 0 auto;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer;font-size:14px}
   .chip:hover{border-color:var(--accent)}
   .chip.active{background:var(--accent);border-color:var(--accent);color:#171204;font-weight:700}
+  #catSelect{display:none;width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:15px}
+  @media (max-width:719px){.filters .chip{display:none}#catSelect{display:block}}
   .chip .n{opacity:.75;font-size:12px;margin-left:4px}
   main{max-width:1280px;margin:0 auto;padding:0 20px 40px}
   .stage{position:sticky;top:65px;z-index:10;background:var(--bg);padding:16px 0 8px}
@@ -63,7 +65,9 @@
   </div>
 </header>
 <main>
-  <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by category">
+    <select id="catSelect" aria-label="Filter by category"></select>
+  </div>
   <div class="stage">
     <video id="v" controls playsinline></video>
     <div class="now">
@@ -172,17 +176,25 @@ function renderRails(){
 }
 function buildFilters(){
   const wrap=document.getElementById('filters');
+  const sel=document.getElementById('catSelect');
   const mk=(value,label,count)=>{
     const b=document.createElement('button');b.className='chip'+(value===activeFilter?' active':'');b.dataset.filter=value;
     b.innerHTML=label+(count!=null?` <span class="n">${count}</span>`:'');
     b.onclick=()=>{activeFilter=value;buildFilters();renderView();};
     return b;
   };
-  wrap.innerHTML='';
-  wrap.appendChild(mk('all','All',DATA.channels.length));
-  wrap.appendChild(mk('favs','★ Favorites',favs.size));
-  DATA.categories.forEach(c=>wrap.appendChild(mk(c.id,c.title,DATA.channels.filter(ch=>ch.category===c.id).length)));
+  const opt=(value,label,count)=>{
+    const o=document.createElement('option');o.value=value;
+    o.textContent=label+(count!=null?` (${count})`:'');return o;
+  };
+  wrap.querySelectorAll('.chip').forEach(e=>e.remove());
+  sel.innerHTML='';
+  const entries=[['all','All',DATA.channels.length],['favs','★ Favorites',favs.size]]
+    .concat(DATA.categories.map(c=>[c.id,c.title,DATA.channels.filter(ch=>ch.category===c.id).length]));
+  entries.forEach(([v,l,n])=>{wrap.appendChild(mk(v,l,n));sel.appendChild(opt(v,l,n));});
+  sel.value=activeFilter;
 }
+document.getElementById('catSelect').addEventListener('change',e=>{activeFilter=e.target.value;buildFilters();renderView();});
 function renderView(){
   const needle=q.value.trim().toLowerCase();
   const matches=ch=>(!needle||ch.name.toLowerCase().includes(needle))
